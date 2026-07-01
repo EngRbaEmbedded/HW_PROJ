@@ -1,0 +1,10 @@
+# Proteus / Labcenter cache & recovery files
+*.log
+*.sts
+bestsave.rte
+Backup Of *
+*.pdsbak
+
+# OS junk
+desktop.ini
+Thumbs.db
